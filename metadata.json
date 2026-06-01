@@ -1,0 +1,6 @@
+{
+  "name": "StudioPrompt",
+  "description": "An AI-powered text wizard with custom prompts and image-to-text features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
